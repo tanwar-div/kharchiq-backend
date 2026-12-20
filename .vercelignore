@@ -1,0 +1,8 @@
+tests/
+.env
+.env.*
+cashfree.local.json
+*.db
+.venv/
+Dockerfile
+.dockerignore

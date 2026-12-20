@@ -1,0 +1,15 @@
+# secrets - never commit these
+.env
+.env.*
+!.env.example
+cashfree.local.json
+
+# local data / tooling
+*.db
+*.db-*
+.venv/
+venv/
+__pycache__/
+*.pyc
+.vercel/
+.pytest_cache/
